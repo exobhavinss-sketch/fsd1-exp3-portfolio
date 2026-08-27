@@ -9,85 +9,292 @@
 
 <body>
 
-    <!-- Header -->
+    <!-- ================= HEADER ================= -->
+
     <header>
 
-        <img src="images/profile.jpg" alt="Photo of Bhavin S Shankur" width="150">
+        <figure>
+            <img src="images/profile.jpg"
+                 alt="Photo of Bhavin S Shankur"
+                 width="180"
+                 loading="lazy">
 
-        <h1>Hi, I Am Bhavin Shankur</h1>
+            <figcaption>Bhavin S Shankur</figcaption>
+        </figure>
 
-        <p>B.Tech AIML Student | Full Stack Development Learner</p>
+        <h1>Hi, I Am Bhavin S Shankur</h1>
 
-        <!-- Navigation -->
+        <p>
+            <strong>B.Tech AIML Student</strong> |
+            <em>Full Stack Development Learner</em>
+        </p>
+
+        <p>
+            <a href="resume.pdf" download>
+                📄 Download Resume
+            </a>
+        </p>
+
         <nav>
+
             <a href="#about">About</a> |
             <a href="#skills">Skills</a> |
+            <a href="#skilltable">Skills Table</a> |
             <a href="#projects">Projects</a> |
             <a href="#achievements">Achievements</a> |
             <a href="#contact">Contact</a>
+
         </nav>
 
     </header>
 
+    <!-- ================= MAIN ================= -->
+
     <main>
 
-        <!-- About -->
+        <!-- ================= ABOUT ================= -->
+
         <section id="about">
 
             <h2>About Me</h2>
 
             <p>
-                Hi, I am Bhavin Shankur. I am pursuing B.Tech in Artificial
-                Intelligence and Machine Learning from
-                MIT Vishwaprayag University.
+
+                Hello! I am
+                <strong>Bhavin S Shankur</strong>,
+                currently pursuing
+
+                <abbr title="Bachelor of Technology">
+                    B.Tech
+                </abbr>
+
+                in
+
+                <abbr title="Artificial Intelligence and Machine Learning">
+                    AIML
+                </abbr>
+
+                from MIT Vishwaprayag University.
+
             </p>
 
             <p>
-                Currently, I am studying in the 2nd year of my degree.
+
+                I am currently studying in the
+                <strong>Second Year</strong>
+                of my engineering degree.
+
             </p>
 
             <p>
-                I am learning Full Stack Development and continuously
-                improving my programming, web development, and
-                problem-solving skills.
+
+                I am passionate about
+
+                <strong>Full Stack Development</strong>
+
+                and continuously improving my
+                programming,
+                problem-solving,
+                and software development skills.
+
             </p>
+
+            <blockquote
+                cite="https://www.apple.com">
+
+                "The people who are crazy enough to think they can change the world are the ones who do."
+
+            </blockquote>
 
         </section>
 
-        <!-- Skills -->
+        <!-- ================= SKILLS ================= -->
+
         <section id="skills">
 
             <h2>Skills</h2>
 
             <ul>
-                <li>HTML</li>
-                <li>Git</li>
-                <li>GitHub</li>
-                <li>Full Stack Development</li>
-                <li>Artificial Intelligence and Machine Learning</li>
+
+                <li>
+
+                    Frontend
+
+                    <ul>
+
+                        <li>HTML</li>
+                        <li>CSS (Learning)</li>
+
+                    </ul>
+
+                </li>
+
+                <li>
+
+                    Programming
+
+                    <ul>
+
+                        <li>C</li>
+                        <li>Python</li>
+
+                    </ul>
+
+                </li>
+
+                <li>
+
+                    Tools
+
+                    <ul>
+
+                        <li>Git</li>
+                        <li>GitHub</li>
+                        <li>VS Code</li>
+
+                    </ul>
+
+                </li>
+
+                <li>
+
+                    Artificial Intelligence
+
+                    <ul>
+
+                        <li>Machine Learning</li>
+                        <li>Prompt Engineering</li>
+
+                    </ul>
+
+                </li>
+
             </ul>
+
+            <p>
+
+                Earlier I was learning
+
+                <del>C Programming Only</del>
+
+                and now I am learning
+
+                <ins>Full Stack Development</ins>.
+
+            </p>
+
+        </section>
+                <!-- ================= SKILLS TABLE ================= -->
+
+        <section id="skilltable">
+
+            <h2>Skills Table</h2>
+
+            <table border="1">
+
+                <thead>
+
+                    <tr>
+
+                        <th scope="col">Skill</th>
+                        <th scope="col">Category</th>
+                        <th scope="col">Proficiency</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>HTML</td>
+                        <td rowspan="2">Frontend</td>
+                        <td>Intermediate</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>CSS</td>
+                        <td>Beginner</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Python</td>
+                        <td rowspan="2">Programming</td>
+                        <td>Intermediate</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>C</td>
+                        <td>Intermediate</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Git</td>
+                        <td rowspan="2">Tools</td>
+                        <td>Intermediate</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>GitHub</td>
+                        <td>Intermediate</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Machine Learning</td>
+                        <td>Artificial Intelligence</td>
+                        <td>Beginner</td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
 
         </section>
 
-        <!-- Projects -->
+        <!-- ================= PROJECTS ================= -->
+
         <section id="projects">
 
             <h2>Projects</h2>
 
             <article>
 
-                <h3>Portfolio Website</h3>
+                <h3>Personal Portfolio Website</h3>
 
                 <p>
-                    A personal portfolio website created using HTML
-                    to showcase my background, skills, projects,
-                    achievements, and contact information.
+
+                    A personal portfolio website created using HTML5
+                    semantic elements to showcase my profile,
+                    education, skills, projects,
+                    achievements and contact information.
+
                 </p>
 
-                <a href="https://github.com/exobhavinss-sketch/fsd1-exp3-portfolio" target="_blank"
-                    rel="noopener noreferrer">
-                    View Portfolio Repository on GitHub
-                </a>
+                <p>
+
+                    <a href="https://github.com/exobhavinss-sketch/fsd1-exp3-portfolio"
+                        target="_blank"
+                        rel="noopener">
+
+                        View Portfolio Repository
+
+                    </a>
+
+                </p>
 
             </article>
 
@@ -96,81 +303,225 @@
                 <h3>Git and GitHub Practice</h3>
 
                 <p>
-                    I have practiced creating repositories,
-                    comparing changes, creating pull requests,
-                    and merging files using Git and GitHub.
+
+                    Practiced repository creation,
+                    commits,
+                    pull requests,
+                    merges,
+                    branching,
+                    and GitHub collaboration.
+
                 </p>
 
-                <a href="https://github.com/exobhavinss-sketch" target="_blank" rel="noopener noreferrer">
-                    View My GitHub Profile
-                </a>
+                <p>
+
+                    <a href="https://github.com/exobhavinss-sketch"
+                        target="_blank"
+                        rel="noopener">
+
+                        Visit My GitHub Profile
+
+                    </a>
+
+                </p>
 
             </article>
 
         </section>
 
-        <!-- Achievements -->
+        <!-- ================= ACHIEVEMENTS ================= -->
+
         <section id="achievements">
 
             <h2>Achievements</h2>
 
             <ul>
-                <li>Created repositories on GitHub</li>
-                <li>Practiced Git and GitHub workflows</li>
-                <li>Created and merged pull requests</li>
-                <li>Contributed to multiple GitHub projects</li>
+
+                <li>Created multiple GitHub repositories.</li>
+
+                <li>Completed HTML portfolio projects.</li>
+
+                <li>Practiced Git and GitHub workflows.</li>
+
+                <li>Successfully created and merged Pull Requests.</li>
+
+                <li>Learning Full Stack Development consistently.</li>
+
+                <li>Building AI and Web Development projects.</li>
+
             </ul>
 
         </section>
 
-        <!-- Contact -->
+                <!-- ================= CONTACT ================= -->
+
         <section id="contact">
 
-            <h2>Contact</h2>
+            <h2>Contact Me</h2>
 
-            <p>
-                Personal Email:
-                <a href="mailto:exobhavinss@gmail.com">
-                    exobhavinss@gmail.com
-                </a>
-            </p>
+            <address>
 
-            <p>
-                University Email:
-                <a href="mailto:SCFU425014@mitvpu.ac.in">
-                    SCFU425014@mitvpu.ac.in
-                </a>
-            </p>
+                <p>
+                    <strong>Personal Email:</strong>
 
-            <p>
-                Phone:
-                <a href="tel:+919579111964">
-                    +91 9579111964
-                </a>
-            </p>
+                    <a href="mailto:exobhavinss@gmail.com">
+                        exobhavinss@gmail.com
+                    </a>
+                </p>
 
-            <p>
-                GitHub:
-                <a href="https://github.com/exobhavinss-sketch" target="_blank" rel="noopener noreferrer">
-                    github.com/exobhavinss-sketch
-                </a>
-            </p>
+                <p>
+                    <strong>University Email:</strong>
 
-            <p>
-                LinkedIn:
-                <a href="https://www.linkedin.com/in/bhavin-shankur-8421a0371" target="_blank"
-                    rel="noopener noreferrer">
-                    linkedin.com/in/bhavin-shankur-8421a0371
-                </a>
-            </p>
+                    <a href="mailto:SCFU425014@mitvpu.ac.in">
+                        SCFU425014@mitvpu.ac.in
+                    </a>
+                </p>
+
+                <p>
+                    <strong>Phone:</strong>
+
+                    <a href="tel:+919579111964">
+                        +91 9579111964
+                    </a>
+                </p>
+
+                <p>
+                    <strong>GitHub:</strong>
+
+                    <a href="https://github.com/exobhavinss-sketch"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        github.com/exobhavinss-sketch
+
+                    </a>
+                </p>
+
+                <p>
+                    <strong>LinkedIn:</strong>
+
+                    <a href="https://www.linkedin.com/in/bhavin-shankur-8421a0371"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        linkedin.com/in/bhavin-shankur-8421a0371
+
+                    </a>
+                </p>
+
+            </address>
+
+            <h3>Get In Touch</h3>
+
+            <form action="#" method="post">
+
+                <fieldset>
+
+                    <legend>Contact Details</legend>
+
+                    <p>
+
+                        <label for="fullname">
+                            Full Name:
+                        </label>
+
+                        <br>
+
+                        <input
+                            type="text"
+                            id="fullname"
+                            name="fullname"
+                            required>
+
+                    </p>
+
+                    <p>
+
+                        <label for="email">
+                            Email Address:
+                        </label>
+
+                        <br>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            required>
+
+                    </p>
+
+                    <p>
+
+                        <label for="reason">
+                            Reason for Contact:
+                        </label>
+
+                        <br>
+
+                        <select
+                            id="reason"
+                            name="reason">
+
+                            <option value="job">
+                                Job Opportunity
+                            </option>
+
+                            <option value="freelance">
+                                Freelance Project
+                            </option>
+
+                            <option value="general">
+                                General Enquiry
+                            </option>
+
+                        </select>
+
+                    </p>
+
+                    <p>
+
+                        <label for="message">
+                            Message:
+                        </label>
+
+                        <br>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="6"
+                            cols="45"
+                            required></textarea>
+
+                    </p>
+
+                    <p>
+
+                        <input
+                            type="submit"
+                            value="Send Message">
+
+                    </p>
+
+                </fieldset>
+
+            </form>
 
         </section>
 
     </main>
 
+    <!-- ================= FOOTER ================= -->
+
     <footer>
 
-        <p>&copy; 2026 Bhavin S Shankur. All rights reserved.</p>
+        <p>
+
+            &copy; 2026 Bhavin S Shankur.
+            All Rights Reserved.
+
+        </p>
 
     </footer>
 
